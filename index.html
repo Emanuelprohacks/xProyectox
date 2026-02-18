@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto</title>
+</head>
+<style>
+    *{
+        margin: 0px;
+        padding: 3px;
+        border: #ffffff px solid;
+    }
+    body{
+        background: #1a1c12;
+        text-align: center;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0px;
+    }
+    .Informacion{
+        background: #1a1c12;
+        border: 4px solid;
+        border-image: conic-gradient(from 0deg, 
+            #ff00ff 0deg, #ff0000 60deg, #ffff00 120deg,#00ff00 180deg, #00ffff 240deg, #0000ff 300deg, #ff00ff 360deg) 1;
+        display: flex;
+        flex-wrap: wrap;
+        width: 600px;
+        height: 100px;
+        border-radius: 0px;
+        margin: 10px auto;
+        overflow: hidden;
+        position: relative;   
+        animation: fluir-colores 2s linear infinite;             
+    }
+    .Informacion1{
+         background: #1a1c12;
+        border: 4px solid;
+        border-image: conic-gradient(from 0deg, 
+            #ff00ff 0deg, #ff0000 60deg, #ffff00 120deg,#00ff00 180deg, #00ffff 240deg, #0000ff 300deg, #ff00ff 360deg) 1;
+        display: flex;
+        flex-wrap: wrap;
+        width: 740px;
+        height: 100px;
+        border-radius: 0px;
+        margin: 10px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    .Informacion2{
+         background:#1a1c12;
+        border: 4px solid;
+        border-image: conic-gradient(from 0deg, 
+            #ff00ff 0deg, #ff0000 60deg, #ffff00 120deg,#00ff00 180deg, #00ffff 240deg, #0000ff 300deg, #ff00ff 360deg) 1;
+        display: flex;
+        flex-wrap: wrap;
+        width: 850px;
+        height: 150px;
+        border-radius: 0px;
+        margin: 10px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    .Informacion3{
+         background: #1a1c12;
+        border: 4px solid;
+        border-image: conic-gradient(from 0deg, 
+            #ff00ff 0deg, #ff0000 60deg, #ffff00 120deg,#00ff00 180deg, #00ffff 240deg, #0000ff 300deg, #ff00ff 360deg) 1;
+        display: flex;
+        flex-wrap: wrap;
+        width: 500px;
+        height: 255px;
+        border-radius: 0px;
+        margin: 10px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    .Informacion4{
+         background:#1a1c12;
+        border: 4px solid;
+        font-size: ;
+        padding: 3vw;
+        border-image: repeating-conic-gradient(from 0deg, 
+            #ff00ff 0deg, #ff0000 60deg, #ffff00 120deg,#00ff00 180deg, #00ffff 240deg, #0000ff 300deg, #ff00ff 360deg) 1;
+        display: flex;
+        flex-wrap: wrap;
+        width: 500px;
+        height: 289px;
+        border-radius: 20px;
+        margin: 10px auto;
+        overflow: hidden;
+        position: relative;
+    }
+    .Informacion5{
+         background: #1a1c12;
+        border: 4px solid;
+        border-image: conic-gradient(from 0deg, 
+            #ff00ff 0deg, #ff0000 60deg, #ffff00 120deg,#00ff00 180deg, #00ffff 240deg, #0000ff 300deg, #ff00ff 360deg) 1;
+        display: flex;
+        flex-wrap: wrap;
+        width: 770px;
+        height: 209px;
+        border-radius: 20px;
+        margin: 10px auto;
+        overflow: hidden;
+        position: relative;
+    }
+     .precausiones{
+        background: #c9f12b;
+        border: #06309b02 8px solid;
+        display: flex;
+        flex-wrap: wrap;
+        width: 200px;
+        height: 200px;
+        border-radius: 0%;
+        overflow: hidden;
+        position: relative;
+        animation: 2s
+    }
+.precausiones:hover{
+    border-radius: 50%;
+    transition: 1.4s ;
+    opacity: 0.5;
+}
+.exe12{
+    background: #2be7f1;
+        border: #06309b02 8px solid;
+        display: flex;
+        flex-wrap: wrap;
+        width: 200px;
+        height: 200px;
+        margin-top: -221px;
+        margin-left: 240px;
+        border-radius: 0%;
+        overflow: hidden;
+        position: relative;
+}
+.exe12:hover{
+    border-radius: 50% 0 50% 0;
+    transition: 1.4s;
+    opacity: 0.7;
+}
+.exe22{
+    background: #5c2bf1;
+        border: #06309b02 8px solid;
+        display: flex;
+        flex-wrap: wrap;
+        width: 200px;
+        height: 200px;
+        margin-top: -221px;
+        margin-left: 480px;
+        border-radius: 0%;
+        overflow: hidden;
+        position: relative;
+}
+.exe22:hover{
+    border-radius: 50% / 25%;
+    transition: 1.4s;
+    opacity: 0.8;
+}
+    .fx-neon-pulse {
+      background: #000;
+      color: #fff;
+      border: 3px solid #ff00ff;
+      box-shadow: 
+        0 0 10px #ff00ff,
+        inset 0 0 10px #ff00ff;
+      animation: neon-idle 2s ease-in-out infinite;
+    }
+    .fx-neon-pulse:hover {
+      background: #ff00ff;
+      color: #000;
+      box-shadow: 
+        0 0 20px #ff00ff,
+        0 0 40px #ff00ff,
+        0 0 60px #ff00ff,
+        0 0 80px #ff00ff,
+        inset 0 0 20px #fff;
+      animation: neon-pulse 0.1s ease-in-out infinite;
+    }
+  .fx-liquid {
+      background: transparent;
+      border: 2px solid #00d4ff;
+      color: #00d4ff;
+      position: relative;
+      overflow: hidden;
+    }
+    .fx-liquid::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 0;
+      background: #00d4ff;
+      transition: height 0.5s ease;
+      z-index: -1;
+      border-radius: 50% 50% 0 0;
+      hidden;
+    }
+    .fx-liquid:hover {
+      color: #000;
+      border-color: #00d4ff;
+    }
+    .fx-liquid:hover::before {
+      height: 180%;
+      animation: wave 0.8s ease-in-out;
+    }
+      .fx-rings {
+  background: linear-gradient(135deg, #5efce8 0%, #736efe 100%);
+  position: relative;
+  overflow: visible;
+  transition: all 0.3s ease;
+}
+
+.fx-rings::before,
+.fx-rings::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: 3px solid #5efce8;
+  border-radius: 8px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+
+.fx-rings:hover {
+  transform: scale(1.05);
+  box-shadow: 
+    0 0 25px rgba(115, 110, 254, 0.6),
+    0 0 45px rgba(94, 252, 232, 0.4);
+}
+
+.fx-rings:hover::before {
+  animation: ring-expand 1.5s ease-out infinite;
+}
+
+.fx-rings:hover::after {
+  animation: ring-expand 1.5s ease-out 0.5s infinite;
+}
+
+@keyframes ring-expand {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0;
+  }
+}
+      /* Animations */
+    @keyframes neon-idle {
+      0%, 100% { 
+        box-shadow: 
+          0 0 10px #ff00ff,
+          inset 0 0 10px #ff00ff;
+      }
+      50% { 
+        box-shadow: 
+          0 0 15px #ff00ff,
+          inset 0 0 15px #ff00ff;
+      }
+    }
+
+    @keyframes neon-pulse {
+      0%, 100% { 
+        box-shadow: 
+          0 0 20px #ff00ff,
+          0 0 40px #ff00ff,
+          0 0 60px #ff00ff,
+          0 0 80px #ff00ff,
+          inset 0 0 20px #fff;
+      }
+      50% { 
+        box-shadow: 
+          0 0 30px #ff00ff,
+          0 0 50px #ff00ff,
+          0 0 70px #ff00ff,
+          0 0 100px #ff00ff,
+          inset 0 0 30px #fff;
+      }
+    }
+
+    @keyframes border-flow {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    @keyframes ring-expand {
+      0% {
+        width: 100%;
+        height: 100%;
+        opacity: 0.8;
+      }
+      100% {
+        width: 160%;
+        height: 200%;
+        opacity: 0;
+      }
+    }
+
+
+    label{
+        margin-left: 50px;
+    }
+    p{
+        color: #d8e783;
+        text-align: left;
+    }
+    h1{
+        color: #ff85d5;
+        text-align: center;
+    }
+    h2{
+        color: #25f43a;
+        text-align: center;
+    }
+    li{
+        color: rgb(75, 249, 255);
+    }
+    strong{
+    color: rgb(94, 236, 132);         
+    }
+    ol, ul{
+        display: inline-block;
+        text-align: left;
+    }
+   .schematic-container {
+        width: 200px;
+        height: 200px;
+        background-color: #1a1a1d; /* Fondo oscuro técnico */
+        border-radius: 12px;
+        border: 2px solid #333;
+        position: relative;
+        margin: 20px auto 10px auto; /* Centrado con margen inferior para el botón */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    /* Etiquetas de Texto */
+    .label-txt {
+        position: absolute;
+        color: #888;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+    .lbl-pos { top: 8px; left: 10px; color: #ff6b6b; } /* Un toque rojo para positivo */
+    .lbl-neg { bottom: 8px; left: 10px; color: #4ecdc4; } /* Un toque cian para negativo */
+    .lbl-bulb { bottom: 25px; font-size: 8px; color: #aaa; width: 30px; text-align: center; }
+
+    /* Estructura de Cables (Rieles y Ramas) */
+    .wire-path {
+        position: absolute;
+        background: #4a4a4a; /* Color del cable apagado */
+        border-radius: 2px;
+        transition: all 0.4s ease;
+    }
+    /* Rieles Horizontales */
+    .rail-top { top: 35px; left: 25px; right: 25px; height: 3px; }
+    .rail-bot { bottom: 35px; left: 25px; right: 25px; height: 3px; }
+    /* Ramas Verticales */
+    .branch-v { width: 3px; top: 35px; bottom: 35px; }
+    .b1 { left: 35px; } /* Rama Batería */
+    .b2 { left: 100px; } /* Rama Foco 1 */
+    .b3 { left: 165px; } /* Rama Foco 2 */
+
+    /* Componente: Batería */
+    .bat-unit {
+        position: absolute;
+        top: 50%;
+        left: 35px;
+        transform: translate(-50%, -50%);
+        background: #2c2c2c;
+        border: 1px solid #555;
+        padding: 4px 6px;
+        border-radius: 4px;
+        color: #fff;
+        font-size: 11px;
+        font-weight: bold;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    .bolt-icon { color: #ffd700 ; margin-left: 3px; font-size: 12px;}
+
+    /* Componente: Bombillas (Focos) */
+    .bulb-unit {
+        position: absolute;
+        top: 50%;
+        width: 28px;
+        height: 28px;
+        background: radial-gradient(circle at 30% 30%, #555, #2a2a2a);
+        border: 2px solid #444;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+        transition: all 0.4s ease-in-out;
+        box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+    }
+
+    /* --- INTERACCIÓN (Checkbox Hack) --- */
+    #circuit-switch { display: none; }
+
+    /* Estado Encendido: Cables */
+    #circuit-switch:checked ~ .schematic-container .wire-path {
+        background: #a3daa4; /* Los cables se aclaran ligeramente */
+        box-shadow: 0 0 3px rgba(254, 228, 228, 0.2);
+    }
+    /* Estado Encendido: Bombillas brillando */
+    #circuit-switch:checked ~ .schematic-container .bulb-unit {
+        background: radial-gradient(circle at 30% 30%, #fff, #ffd700); /* Centro blanco, borde amarillo */
+        border-color: #ffffa0;
+        box-shadow: 
+            0 0 20px #ffd700, /* Brillo externo intenso */
+            0 0 5px #fff inset; /* Brillo interno */
+    }
+
+    /* Botón de Acción (Estilo Referencia) */
+    .power-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 80px;
+        height: 35px;
+        background-color: #8401ff; /* Verde brillante */
+        color: #fff;
+        font-size: 18px;
+        border-radius: 8px;
+        margin: 0 auto 20px auto;
+        cursor: pointer;
+        box-shadow: 0 4px 0 #8401ff; /* Efecto 3D */
+        transition: all 0.1s;
+        border: none;
+        user-select: none;
+    }
+    .power-btn:active {
+        transform: translateY(3px);
+        box-shadow: 0 1px 0 #8401ff;
+    }
+    .power-btn:hover {
+        background-color: #8401ff;
+    }
+    .ano{
+     background: #1a1c12;
+        border: var(--bold-off,--bold-on) 2px solid;
+        background: var(--withd-off,--withd-on);
+        display: flex;
+        flex-wrap: wrap;
+        width: 170px;
+        height: 170px;
+        border-radius: 100px;
+        margin-left: 260px;
+        overflow: hidden;
+        margin-top: 10px;
+        position: relative; 
+    }
+    .ano1{
+     background: #1a1c12;
+        border: var(--bold-off,--bold-on) 2px solid;
+        background: var(--withd-off,--withd-on);
+        display: flex;
+        flex-wrap: wrap;
+        width: 170px;
+        height: 170px;
+        border-radius: 100px;
+        overflow: hidden;
+        position: relative;
+        margin-top: -177px; 
+    }
+    .ano2{
+     background: #1a1c12;
+        border: var(--bold-off,--bold-on) 2px solid;
+        background: var(--withd-off,--withd-on);
+        display: flex;
+        flex-wrap: wrap;
+        width: 170px;
+        height: 170px;
+        border-radius: 100px;
+        overflow: hidden;
+        position: relative; 
+        margin-top: -180px;
+        margin-left: 530px;
+    }
+    
+ :root{
+  --withd-off: #000000;
+  --withd-on: #ebf265;
+  --bold-off: #4f4f4f8f;
+  --bold-on: #86c91a;
+}
+
+
+
+.active {
+  background: var(--withd-on);
+  border: var(--bold-on) 4px solid;
+}
+
+.Fox {
+  cursor: pointer;
+  transform: scale(1.8);
+  user-select: none;
+  margin: 20px;
+}
+    .calculador{
+        border: #df61cc 3px solid;
+        max-width:  300px;
+        margin-left: 250px;
+        height: 200px;
+
+    }
+    .coi{
+        display: flex;
+    }
+    .car{
+        border-radius: 20px;
+        margin-left: 10px;
+        height: 50px;
+        background: #000000;
+        flex: 1;
+        transition: .3s all ease;
+    }
+    .car:hover{
+        flex: 2;
+        background-color: rgba(207, 207, 207);
+        transition: 1.2s;
+    }
+   
+ table{
+    display: flex;
+ }
+    td,tr{
+        border: #95ff68 2px solid;
+        position: relative;
+        left: 90px ;
+        transform: scale(1.01);
+    }
+    td{
+        color: #f9f4ff;
+        font-family: 'Times New Roman', Times, serif;
+    }
+   
+</style>
+<body>
+
+    <div class="coi">
+        <div class="car"><b style="color: #279d27;">Nombre:</b> Emanuel Isaias Chica Garcia</div>
+        <div class="car"><b style="color: #0000ff;"> Curso: </b> 2do "A" Informatica</div>
+        <div class="car"><b style="color: #91069b;"> Licenciada: </b> Maria Eugenia Moreta</div>
+        <div class="car"> <b style="color: #0e767f;">Proyecto Interdiciplinario </b></div>
+        <div class="car"><b style="color: #09d01d;">Año Lectivo: 2025-2026</b></div>
+    </div>
+    
+    <h1>¿Que es un circuito paralelo?</h1>
+    <div class="Informacion"><p>
+        En circuito paralelo es una forma de conexión eléctrica en la que los componentes (como resistencias, bombillas, condensadores, etc.) 
+     están conectados de tal manera que cada uno tiene su propia trayectoria independiente para la corriente. Esto significa que los terminales 
+      de entrada de todos los dispositivos coinciden entre sí, y lo mismo ocurre con los terminales de salida.
+    </p></div>
+    
+    <h2>Características principales</h2>
+    <div class="Informacion1"><p>
+         <strong>Voltaje constante:</strong> Todos los elementos conectados en paralelo reciben el mismo voltaje.<br>
+         <strong>Independencia de funcionamiento:</strong> Si un componente falla, los demás siguen funcionando normalmente.<br>
+         <strong>Uso cotidiano:</strong> Es el tipo de conexión que se emplea en las instalaciones eléctricas de las viviendas.<br>
+         <strong>Corriente total:</strong> La corriente que circula por el circuito es la suma de las corrientes que pasan por cada rama.<br>
+    </p></div>
+   
+        <h1>Circuito Paralelo</h1>
+    <h2>Partes de un circuito electrico</h2>
+    <div class="Informacion2"> <p>
+         <strong>Fuente de alimentación:</strong> Proporciona la energía necesaria para que el circuito funcione correctamente.<br>
+         <strong>Conductores: </strong> Cables o pistas que conectan los elementos y permiten el flujo de corriente.<br>
+        <strong> Receptores:</strong> Son los dispositivos que consumen la energía eléctrica, como bombillas, motores, etc.</br>
+        <strong>Elementos de control:</strong>Permiten abrir, cerrar o dirigir la corriente: interruptores, pulsadores, conmutadores.<br>
+        <strong>Elementos de protección:</strong>Protegen el circuito y a las personas frente a sobrecorrientes o cortocircuitos: fusibles, disyuntores. </li>
+        <strong>Puntos de conexión y nodos:</strong>Nodos donde se unen dos o más conductores; en esquemas marcan las ramas del circuito.<br>
+        <strong>Carga:</strong>Término general para cualquier componente que transforma la energía eléctrica en otra forma (luz, calor, movimiento).<br>    
+    </p></div>
+    <h1 style="text-align: center;">EJEMPLO DE CIRCUITO PARALELO</h1>
+
+    <input type="checkbox" id="circuit-switch">
+
+    <div class="schematic-container">
+        <span class="label-txt lbl-pos">+ Riel Positivo 9V</span>
+        <span class="label-txt lbl-neg">- Riel Negativo 0V</span>
+
+        <div class="wire-path rail-top"></div>
+        <div class="wire-path rail-bot"></div>
+        <div class="wire-path branch-v b1"></div>
+        <div class="wire-path branch-v b2"></div>
+        <div class="wire-path branch-v b3"></div>
+
+        <div class="bat-unit">
+            9V <span class="bolt-icon">⚡</span>
+        </div>
+
+        <div class="bulb-unit" style="left: 100px;"></div>
+        <span class="label-txt lbl-bulb" style="left: 85px;">💡 Carga 1</span>
+
+        <div class="bulb-unit" style="left: 165px;"></div>
+        <span class="label-txt lbl-bulb" style="left: 150px;">💡 Carga 2</span>
+    </div>
+
+    <label for="circuit-switch" class="power-btn">
+        ⚠️
+    </label>
+
+    <h1>Formulas</h1>
+    <h2>Corriente Total:</h2>
+    <div class="Informacion3"><p>
+     fórmula fundamental para calcular la corriente total (It
+) en un circuito <br> eléctrico, basada en la Ley de Ohm, es
+It = Vt / Rt. Esta fórmula divide el <br> voltaje total (Vt
+) de la fuente entre la resistencia total o equivalente (Rt
+) del <br>circuito. La corriente se mide en amperios (A)
+ <img style="transform: scale(0.4); margin-top: -80px; margin-left: -40px; border: #00ffff 6px solid;" src="https://i.pinimg.com/originals/05/54/0b/05540b6fae88b351d6d2e6e0b8058908.jpg" alt="waos">
+</p></div>
+ <div class="calculadora-de-resistencia" style="height: auto; min-height: 200px;">
+    <h3 style="color: #ff85d5; text-align: center; width: 100%;">Ley de Ohm (Corriente)</h3>
+    <p style="width: 100%; text-align: center;">Ingresa Voltaje y Resistencia</p>
+    
+    <div class="calculador" style="display: flex; flex-direction: column; align-items: center; gap: 10px; width: 100%;">
+        
+        <div>
+            <label for="voltaje" style="color: white; margin: 0;">Voltaje (V):</label>
+            <input type="number" id="voltaje" placeholder="Ej: 10">
+        </div>
+
+        <div>
+            <label for="resistencia" style="color: white; margin: 0;">Resistencia (Ω):</label>
+            <input type="number" id="resistencia" placeholder="Ej: 20">
+        </div>
+
+        <button class="fx-neon-pulse" onclick="calcularCorriente()" style="margin-top: 10px;padding: 12px 30px;border-radius: 25px; cursor: pointer;">Calcular Corriente</button>
+        
+        <p id="resultado" style="margin-top: 10px; color: #94ffed; font-weight: bold;"></p>
+    </div>
+
+    <script>
+        function calcularCorriente() {
+            let voltaje = document.getElementById("voltaje").value;
+            let resistencia = document.getElementById("resistencia").value;
+
+            voltaje = parseFloat(voltaje);
+            resistencia = parseFloat(resistencia);
+
+            if (isNaN(voltaje) || isNaN(resistencia)) {
+                document.getElementById("resultado").innerText = "Por favor ingresa números válidos.";
+                return;
+            }
+            if (resistencia === 0) {
+                document.getElementById("resultado").innerText = "La resistencia no puede ser 0.";
+                return;
+            }
+
+            let corriente = voltaje / resistencia;
+
+            document.getElementById("resultado").innerText = "La corriente total es: " + corriente.toFixed(2) + " A";
+        }
+    </script>
+</div>
+    <h2>Resistencia Total:</h2>
+    <div class="Informacion4"><p>
+        La resistencia total (Rt) de un circuito en paralelo se calcula como el recíproco de la suma de los inversos de cada resistencia:
+1/Rt = 1/R1 + 1/R2 + ... + 1/Rn. Para solo dos resistencias, la fórmula simplificada es el producto sobre la suma:
+Rt=(R1×R2)/(R1+R2). La resistencia total siempre es menor que la menor de las resistencias individuales.
+<img style="transform: scale(0.5);margin-top: -60px; margin-left: -340px;position: absolute;" src="https://www.wikihow.com/images_en/thumb/2/28/Calculate_Total_Resistance_in_Circuits_Step_11_Version_2-ES.png/460px-Calculate_Total_Resistance_in_Circuits_Step_11_Version_2-ES.png" alt="iamgen">
+    </p></div>  
+   <div class="calculadora-de-resistencia" style="height: auto; min-height: 260px; border-color: #25f43a;">
+    <h3 style="color: #25f43a; width: 100%;">Calculadora de RT (Paralelo)</h3>
+    <p style="width: 100%; text-align: center; font-size: 0.9em;">Calcula la equivalencia de dos resistencias</p>
+    
+    <div class="calculador" style="display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%;">
+        <div>
+            <label style="color: white; margin: 0;">Resistencia 1 (Ω):</label><br>
+            <input type="number" id="r1_input" placeholder="Ej: 150">
+        </div>
+
+        <div>
+            <label style="color: white; margin: 0;">Resistencia 2 (Ω):</label><br>
+            <input type="number" id="r2_input" placeholder="Ej: 50">
+        </div>
+
+        <button class="fx-liquid" onclick="calcularResistenciaTotal()" style="margin-top: 10px;padding: 12px 30px;border-radius: 25px; cursor: pointer;">Calcular Rt</button>
+        
+        <p id="resultadoRT" style="margin-top: 10px; color: #00ffff; font-family: monospace; font-size: 1.2em;"></p>
+    </div>
+</div>
+
+<script>
+    function calcularResistenciaTotal() {
+        let r1 = parseFloat(document.getElementById("r1_input").value);
+        let r2 = parseFloat(document.getElementById("r2_input").value);
+
+        if (isNaN(r1) || isNaN(r2) || r1 <= 0 || r2 <= 0) {
+            document.getElementById("resultadoRT").innerText = "Error: Ingresa valores mayores a 0";
+            return;
+        }
+
+        let rt = (r1 * r2) / (r1 + r2);
+
+        document.getElementById("resultadoRT").innerText = "RT = " + rt.toFixed(2) + " Ω";
+    }
+</script>
+<h2>Voltaje</h2>
+<div class="Informacion5">
+    <p>
+        El voltaje (también llamado tensión eléctrica o diferencia de potencial) <br>
+        es una magnitud física que mide la energía que un campo eléctrico proporciona <br>
+        a una carga para moverla entre dos puntos de un circuito. En términos simples, <br>
+         es como la “presión” que empuja a los electrones a través de un conductor, <br>
+         permitiendo que circule la corriente eléctrica. Su formula es: <br> V= I x R 
+    </p>
+    <img style="transform: scale(0.5); margin-top: -160px;margin-left:400px ; border: #e2f230 5px solid;" src="https://tse3.mm.bing.net/th/id/OIP.2ZDiTEoVn-wKVa-OSWkpzgHaEK?cb=defcachec2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="voltaje">
+    </div>
+<div class="calculadora-de-resistencia" style="height: auto; min-height: 260px; border-color: #00ffff;">
+    <h3 style="color: #00ffff; width: 100%;">Calculadora de Voltaje (V)</h3>
+    <p style="width: 100%; text-align: center; font-size: 0.9em;">Halla la tensión necesaria</p>
+    
+    <div class="calculador" style="display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%;">
+        <div>
+            <label style="color: white; margin: 0;">Corriente (A):</label><br>
+            <input type="number" id="corriente_v" placeholder="Ej: 0.10">
+        </div>
+
+        <div>
+            <label style="color: white; margin: 0;">Resistencia (Ω):</label><br>
+            <input type="number" id="resistencia_v" placeholder="Ej: 2">
+        </div>
+
+        <div class="btn-box"> <button class="fx-rings" onclick="calcularVoltaje()" style="margin-top: 10px; background-color: #00ffff; color: black; border: none; padding: 5px 15px; border-radius: 5px; cursor: pointer; font-weight: bold;"> 
+            Calcular Voltaje         </button> </div>
+        
+        <p id="resultadoV" style="margin-top: 10px; color: #ff00ff; font-family: monospace; font-size: 1.2em;"></p>
+    </div>
+</div>
+<script>
+    function calcularVoltaje() {
+        let i = parseFloat(document.getElementById("corriente_v").value);
+        let r = parseFloat(document.getElementById("resistencia_v").value);
+
+        if (isNaN(i) || isNaN(r)) {
+            document.getElementById("resultadoV").innerText = "Ingresa valores válidos";
+            return;
+        }
+
+        let voltaje = i * r;
+
+        document.getElementById("resultadoV").innerText = "Voltaje: " + voltaje.toFixed(2) + " V";
+    }
+</script>
+<h2 style="text-align: center;">Cuadro Comparativo  Circuito Paralelo y Circuito en Serie </h2>
+ <table>
+    <tr>
+        <td> <strong style="color: #1eff00;"> Caracteristicas </strong></td>
+        <td><strong style="color: #1eff00;">Circuito en serie</strong></td>
+        <td><strong style="color: #1eff00;">Circuito en Paralelo</strong></td>
+    </tr>
+    <tr>
+        <td><strong style="color: #ffbf00;">Voltaje</strong></td>
+        <td>Se divide entre las cargas</td>
+        <td>Es el mismo para todos (Igual)</td>
+    </tr>
+    <tr>
+        <td><strong style="color: #ffbf00;">Corriente</strong></td>
+        <td>Es a misma en todo el circuito</td>
+        <td>Se divide cada rama</td>
+    </tr>
+    <tr>
+        <td><strong style="color: #ffbf00;">Si falla un foco</strong></td>
+        <td>Todo el circuito se apaga</td>
+        <td>Los demas siguen encendidos</td>
+    </tr>
+    <tr>
+        <td><strong style="color: #ffbf00;">Resistencia Total</strong></td>
+        <td>Aumennta el aañadir mas focos</td>
+        <td>Disminuye el añadir mas focos</td>
+    </tr>
+ </table>
+<div class="card-neon" style="text-align: center; border: #d0ff01 3px solid; width: 510px;height: 190px;position: relative;margin-left: 200px;">
+    <h2 style="color: #ff45f6;">⚡ Desafío Rápido ⚡</h2>
+    <p style="color: #dcf425;">1. Si conectas más bombillas en <strong>paralelo</strong>, ¿qué pasa con la resistencia total?</p>
+    
+    <div style="display: flex; justify-content: center; gap: 15px; margin-top: 15px;">
+        <button class="fx-liquid" onclick="verificarRespuesta(false)" style="padding: 10px 20px; cursor:pointer;">Aumenta</button>
+        <button class="fx-rings" onclick="verificarRespuesta(true)" style="padding: 10px 20px; cursor:pointer;">Disminuye</button>
+    </div>
+
+    <p id="feedback-quiz" style="margin-top: 20px; font-weight: bold; min-height: 24px;"></p>
+    <script>
+    
+    function verificarRespuesta(esCorrecto) {
+    const feedback = document.getElementById("feedback-quiz");
+    
+    if (esCorrecto) {
+        feedback.innerHTML = "✅ ¡Correcto! Al dar más caminos a la corriente, la resistencia total baja.";
+        feedback.style.color = "#00ff00"; // Verde neón
+        feedback.style.textShadow = "0 0 10px #00ff00";
+    } else {
+        feedback.innerHTML = "❌ Incorrecto. Piénsalo como una manguera: más agujeros permiten que el agua salga más fácil.";
+        feedback.style.color = "#ff0000"; // Rojo neón
+        feedback.style.textShadow = "0 0 10px #ff0000";
+    }
+}
+ </script>
+</div>
+<h2>Sección de Seguridad Eléctrica</h2>
+<p ><h3 style="color: #ff243a;">En un circuito paralelo, cada vez que conectas un receptor nuevo, la corriente total aumenta. Si no se controla, esto puede ser peligroso.</h3></p>
+<div class="precausiones"><p style="color: #000;padding: 25px;"><strong style="color: #0000ff;">⚠️ No sobrecargues: </strong>En paralelo, más dispositivos significan más corriente total. Demasiados pueden derretir los cables o saltar los fusibles.</p>
+</div>
+ <div class="exe12">
+    <p style="color: #000;padding: 15px;"> <h5><strong style="color: #06309b;">🚫 Evita la Sobrecarga de Nodos:</strong> </h5><h5> Al conectar demasiados dispositivos en paralelo (como en una regleta o "zapatilla"), la corriente total ($I_t$) puede superar la capacidad del cable principal, provocando que se derrita el aislante y cause <br> un incendio. </h5></p>
+ </div>
+    <div class="exe22">
+        <p style="padding: 20px;">  <strong style="color: #eaff00;"> 🫥 El Riesgo del Cortocircuito: </strong> <h5> En paralelo, si un cable positivo toca directamente al negativo sin pasar por una resistencia (bombilla), la resistencia cae a casi cero y la corriente tiende a infinito, generando chispas o explosiones instantáneas. </h5></p>
+    </div>
+    <h2>Ejemplos de la vida real </h2>
+    <div class="ano"><p style="color: #000;padding: 10px; text-align: center; margin-top: 29px;">Faros de un auto: <br> Si se quema un faro, el otro te sigue iluminando el camino.  </p></div>
+<div class="ano1"> <p style="color: #000;padding: 10px; text-align: center; margin-top: 29px;"> Faros de un auto: <br> Si se quema un faro, el otro te sigue iluminando el camino. </p> </div>
+           <div class="ano2"> <p style="color: #000;padding: 10px;text-align: center;margin-top: 24px;"> Puertos USB de una computadora: Todos reciben el mismo voltaje de forma independiente.</p> </div>
+           <div class="Fox"><label for="foc" class="Fox" style="color: #00ff00;">Enciende ⚡</label></div>
+          <script>
+           document.querySelector(".Fox").addEventListener("click", () => {
+  document.querySelectorAll(".ano, .ano1, .ano2").forEach(el => {
+    el.classList.toggle("active");
+  });
+});
+</script>
+</body>
+</html>
